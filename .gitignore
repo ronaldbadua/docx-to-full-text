@@ -1,0 +1,5 @@
+node_modules/
+*.docx
+*_full_text.txt
+.DS_Store
+Thumbs.db
